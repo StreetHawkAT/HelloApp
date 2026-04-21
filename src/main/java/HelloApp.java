@@ -1,7 +1,14 @@
 public class HelloApp {
     public static void main(String[] args) {
-    // App prints "Hello World" to the console
-    System.out.println("Hello World");
-}
-}
 
+        if (args.length > 0) {
+
+            String name = args[0]; 
+            // Combine strings using the + operator 
+            System.out.println("Hello, " + name + "!"); 
+        } else {
+ 
+            System.out.println("Hello, World!");
+        }
+    }
+}
